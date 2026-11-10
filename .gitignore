@@ -1,0 +1,17 @@
+data/
+outputs/
+private/
+*.pdf
+*.xlsx
+*.xls
+*.csv
+*.zip
+*.png
+*.jpg
+*.jpeg
+.env
+.env.*
+!.env.example
+__pycache__/
+.venv/
+.DS_Store
