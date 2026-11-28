@@ -1,4 +1,5 @@
-# Standalone copy of data/p3_direct_horizons.csv. Growth rates are YoY (%).
+# Taiwan monetary policy outlook, 27 November 2026. Run from the repository root.
+# Embedded DGBAS inputs are documented in docs/sources.md. Growth rates are YoY (%).
 d <- read.csv(text = "origin,target_horizon,origin_forecast,origin_advance,target_forecast,target_advance,outlook_id
 2017Q1,1,2.45,2.56,2.29,2.1,212090
 2017Q2,1,2.14,2.1,1.87,3.11,212648
